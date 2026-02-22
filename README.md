@@ -1,4 +1,4 @@
-# Unidad 1: Introducción a la Graficación por Computadora
+# Apuntes Unidad 1: Introducción a la Graficación por Computadora
 
 Este repositorio contiene la investigación documental correspondiente a la **Unidad 1** de la asignatura **Graficación**
 
@@ -134,3 +134,9 @@ $$g(x,y) = T[f(x,y)]$$
     * **Suavizado (Blur):** Kernel de promedio que elimina ruido.
     * **Detección de Bordes:** Resalta cambios bruscos de intensidad.
 * **Histograma:** Representación gráfica de la distribución de tonos, vital para mejorar el contraste mediante ecualización.
+
+  ## Fuentes bibliograficas:
+  * Foley, J. D., Van Dam, A., Feiner, S. K., & Hughes, J. F. (1996). Computer Graphics: Principles and Practice. Addison-Wesley Professional.
+  * González, R. C., & Woods, R. E. (2018). Digital Image Processing. Pearson.
+  * Shirley, P., & Marschner, S. (2009). Fundamentals of Computer Graphics. AK Peters/CRC Press.
+  * Secretaría de Educación Pública (SEP). Plan de Estudios Ingeniería en Sistemas Computacionales: Graficación (SCC-1010).
